@@ -1,0 +1,53 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+# 用法：复制到 ~/.config/starship.toml，或把需要的段落合并进去
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """$username$hostname$directory$git_branch$git_status$all$character"""
+
+[character]
+success_symbol = "[❯](green)"
+error_symbol = "[❯](red)"
+vimcmd_symbol = "[❮](cyan)"
+
+[directory]
+style = "cyan"
+truncation_length = 4
+
+[git_branch]
+symbol = ""
+format = "[$symbol$branch]($style) "
+style = "purple"
+
+[git_status]
+style = "yellow"
+
+[username]
+style_user = "bright-black"
+style_root = "red"
+format = "[$user]($style) "
+
+[hostname]
+style = "bright-black"
+format = "[$hostname]($style) "
+
+[cmd_duration]
+style = "yellow"
+format = "[$duration]($style) "
+
+[container]
+style = "bright-black"
+
+[python]
+style = "bright-black"
+
+[nodejs]
+style = "bright-black"
+
+[rust]
+style = "bright-black"
+
+[golang]
+style = "bright-black"
+
+[package]
+style = "bright-black"

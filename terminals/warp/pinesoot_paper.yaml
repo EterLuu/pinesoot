@@ -1,0 +1,26 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+name: "Pinesoot Paper"
+accent: "#865e00"
+cursor: "#994515"
+background: "#f5f2ed"
+foreground: "#393632"
+details: lighter
+terminal_colors:
+  bright:
+    black: "#706d67"
+    blue: "#146866"
+    cyan: "#206752"
+    green: "#3a5d13"
+    magenta: "#843b10"
+    red: "#801c25"
+    white: "#25221f"
+    yellow: "#745100"
+  normal:
+    black: "#f1eee9"
+    blue: "#196a98"
+    cyan: "#267760"
+    green: "#446d18"
+    magenta: "#994515"
+    red: "#96232e"
+    white: "#393632"
+    yellow: "#865e00"

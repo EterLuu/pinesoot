@@ -1,0 +1,23 @@
+{
+  "name": "Pinesoot Paper",
+  "background": "#F5F2ED",
+  "foreground": "#393632",
+  "cursorColor": "#994515",
+  "selectionBackground": "#CFCAC3",
+  "black": "#F1EEE9",
+  "brightBlack": "#706D67",
+  "red": "#96232E",
+  "brightRed": "#801C25",
+  "green": "#446D18",
+  "brightGreen": "#3A5D13",
+  "yellow": "#865E00",
+  "brightYellow": "#745100",
+  "blue": "#196A98",
+  "brightBlue": "#146866",
+  "purple": "#994515",
+  "brightPurple": "#843B10",
+  "cyan": "#267760",
+  "brightCyan": "#206752",
+  "white": "#393632",
+  "brightWhite": "#25221F"
+}

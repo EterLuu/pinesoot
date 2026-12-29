@@ -1,0 +1,11 @@
+[Scheme]
+Name=Pinesoot Paper
+ColorForeground=#393632
+ColorBackground=#f5f2ed
+ColorCursor=#994515
+ColorCursorForeground=#f5f2ed
+ColorCursorUseDefault=FALSE
+ColorSelectionBackground=#cfcac3
+ColorSelection=#393632
+ColorSelectionUseDefault=FALSE
+ColorPalette=#f1eee9;#96232e;#446d18;#865e00;#196a98;#994515;#267760;#393632;#706d67;#801c25;#3a5d13;#745100;#146866;#843b10;#206752;#25221f

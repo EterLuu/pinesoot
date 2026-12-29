@@ -1,0 +1,36 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+[colors.primary]
+background = "#F5F2ED"
+foreground = "#393632"
+
+[colors.cursor]
+text = "#F5F2ED"
+cursor = "#994515"
+
+[colors.selection]
+text = "CellForeground"
+background = "#CFCAC3"
+
+[colors.search]
+matches = { foreground = "#F5F2ED", background = "#865E00" }
+focused_match = { foreground = "#F5F2ED", background = "#994515" }
+
+[colors.normal]
+black = "#F1EEE9"
+red = "#96232E"
+green = "#446D18"
+yellow = "#865E00"
+blue = "#196A98"
+magenta = "#994515"
+cyan = "#267760"
+white = "#393632"
+
+[colors.bright]
+black = "#706D67"
+red = "#801C25"
+green = "#3A5D13"
+yellow = "#745100"
+blue = "#146866"
+magenta = "#843B10"
+cyan = "#206752"
+white = "#25221F"

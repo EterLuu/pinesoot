@@ -1,0 +1,31 @@
+{
+  "name": "Pinesoot Ink",
+  "comment": "Pinesoot 松烟 · generated from palette.json, do not edit by hand",
+  "use-theme-colors": false,
+  "foreground-color": "#CACACA",
+  "background-color": "#212121",
+  "use-cursor-color": true,
+  "cursor-foreground-color": "#212121",
+  "cursor-background-color": "#F3A27B",
+  "use-highlight-color": true,
+  "highlight-foreground-color": "#CACACA",
+  "highlight-background-color": "#424242",
+  "palette": [
+    "#2F2F2F",
+    "#EA8180",
+    "#9CC47D",
+    "#E0BB6E",
+    "#69A7D4",
+    "#F3A27B",
+    "#79CAB5",
+    "#CACACA",
+    "#9D9D9D",
+    "#F39392",
+    "#ADD191",
+    "#ECCA86",
+    "#4EB2A6",
+    "#FDB390",
+    "#90D2BA",
+    "#DDDDDD"
+  ]
+}

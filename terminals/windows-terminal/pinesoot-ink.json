@@ -1,0 +1,23 @@
+{
+  "name": "Pinesoot Ink",
+  "background": "#212121",
+  "foreground": "#CACACA",
+  "cursorColor": "#F3A27B",
+  "selectionBackground": "#424242",
+  "black": "#2F2F2F",
+  "brightBlack": "#9D9D9D",
+  "red": "#EA8180",
+  "brightRed": "#F39392",
+  "green": "#9CC47D",
+  "brightGreen": "#ADD191",
+  "yellow": "#E0BB6E",
+  "brightYellow": "#ECCA86",
+  "blue": "#69A7D4",
+  "brightBlue": "#4EB2A6",
+  "purple": "#F3A27B",
+  "brightPurple": "#FDB390",
+  "cyan": "#79CAB5",
+  "brightCyan": "#90D2BA",
+  "white": "#CACACA",
+  "brightWhite": "#DDDDDD"
+}

@@ -1,0 +1,20 @@
+! Pinesoot 松烟 · generated from palette.json, do not edit by hand
+*.background: #F5F2ED
+*.foreground: #393632
+*.cursorColor: #994515
+*.color0: #F1EEE9
+*.color1: #96232E
+*.color2: #446D18
+*.color3: #865E00
+*.color4: #196A98
+*.color5: #994515
+*.color6: #267760
+*.color7: #393632
+*.color8: #706D67
+*.color9: #801C25
+*.color10: #3A5D13
+*.color11: #745100
+*.color12: #146866
+*.color13: #843B10
+*.color14: #206752
+*.color15: #25221F

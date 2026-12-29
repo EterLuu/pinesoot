@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-label="Pinesoot Paper terminal preview" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">
+<rect width="960" height="470" rx="12" fill="#F5F2ED"/>
+<text x="32" y="34" fill="#706D67" font-size="13">Pinesoot Paper  松烟·纸</text>
+<text x="32" y="70" xml:space="preserve"><tspan fill="#267760">~/pinesoot</tspan><tspan fill="#994515"> main</tspan><tspan fill="#865E00"> ●</tspan></text>
+<text x="32" y="95" xml:space="preserve"><tspan fill="#446D18">❯ </tspan><tspan fill="#446D18">ls</tspan><tspan fill="#393632"> -l</tspan></text>
+<text x="32" y="120" xml:space="preserve"><tspan fill="#706D67">drwxr-xr-x  </tspan><tspan fill="#196A98" font-weight="700">terminals</tspan></text>
+<text x="32" y="145" xml:space="preserve"><tspan fill="#706D67">drwxrwxrwx  </tspan><tspan fill="#196A98" font-weight="700">shared</tspan></text>
+<text x="32" y="170" xml:space="preserve"><tspan fill="#706D67">-rwxr-xr-x  </tspan><tspan fill="#446D18" font-weight="700">install.sh</tspan></text>
+<text x="32" y="195" xml:space="preserve"><tspan fill="#706D67">lrwxrwxrwx  </tspan><tspan fill="#267760" font-weight="700">latest</tspan><tspan fill="#393632"> -> README.md</tspan></text>
+<text x="32" y="220" xml:space="preserve"><tspan fill="#706D67">-rw-r--r--  </tspan><tspan fill="#96232E" font-weight="700">backup.tar.gz</tspan></text>
+<text x="32" y="245" xml:space="preserve"></text>
+<text x="32" y="270" xml:space="preserve"><tspan fill="#446D18">❯ </tspan><tspan fill="#446D18">echo</tspan><tspan fill="#865E00"> "hello"</tspan><tspan fill="#706D67">  # comment</tspan></text>
+<text x="32" y="295" xml:space="preserve"><tspan fill="#96232E">❯ </tspan><tspan fill="#96232E" font-weight="700">gti</tspan><tspan fill="#393632"> status</tspan></text>
+<text x="32" y="320" xml:space="preserve"><tspan fill="#393632">zsh: command not found: gti</tspan></text>
+<text x="32" y="345" xml:space="preserve"><tspan fill="#446D18">❯ </tspan><tspan fill="#446D18">git</tspan><tspan fill="#393632"> com</tspan><tspan fill="#706D67">mit -m "autosuggestion"</tspan></text>
+<text x="520" y="70" xml:space="preserve"><tspan fill="#446D18">● </tspan><tspan fill="#865E00" font-weight="700">Edited</tspan><tspan fill="#393632"> 1 file </tspan><tspan fill="#446D18">+2</tspan><tspan fill="#96232E"> -1</tspan></text>
+<rect x="512" y="78" width="416" height="25" fill="#F4DBD9"/><text x="520" y="95" xml:space="preserve"><tspan fill="#96232E">- </tspan><tspan fill="#393632">timeout = </tspan><tspan fill="#994515">5</tspan></text>
+<rect x="512" y="103" width="416" height="25" fill="#DAE9D7"/><text x="520" y="120" xml:space="preserve"><tspan fill="#446D18">+ </tspan><tspan fill="#393632">timeout = </tspan><tspan fill="#994515">30</tspan></text>
+<rect x="512" y="128" width="416" height="25" fill="#DAE9D7"/><text x="520" y="145" xml:space="preserve"><tspan fill="#446D18">+ </tspan><tspan fill="#393632">retries = </tspan><tspan fill="#994515">3</tspan></text>
+<text x="520" y="170" xml:space="preserve"></text>
+<text x="520" y="195" xml:space="preserve"><tspan fill="#393632">Supports </tspan><tspan fill="#146866">--fast</tspan><tspan fill="#393632"> and </tspan><tspan fill="#146866">default</tspan></text>
+<text x="520" y="220" xml:space="preserve"><tspan fill="#393632">See </tspan><tspan fill="#196A98">internal/session.go</tspan></text>
+<text x="520" y="245" xml:space="preserve"></text>
+<text x="520" y="270" xml:space="preserve"><tspan fill="#446D18" font-weight="700">PASS</tspan><tspan fill="#393632"> 18  </tspan><tspan fill="#865E00" font-weight="700">WARN</tspan><tspan fill="#393632"> 1  </tspan><tspan fill="#96232E" font-weight="700">FAIL</tspan><tspan fill="#393632"> 0</tspan></text>
+<text x="520" y="295" xml:space="preserve"><tspan fill="#706D67">? for shortcuts</tspan></text>
+<rect x="32" y="392" width="112" height="26" fill="#F1EEE9"/><rect x="144" y="392" width="112" height="26" fill="#96232E"/><rect x="256" y="392" width="112" height="26" fill="#446D18"/><rect x="368" y="392" width="112" height="26" fill="#865E00"/><rect x="480" y="392" width="112" height="26" fill="#196A98"/><rect x="592" y="392" width="112" height="26" fill="#994515"/><rect x="704" y="392" width="112" height="26" fill="#267760"/><rect x="816" y="392" width="112" height="26" fill="#393632"/><rect x="32" y="418" width="112" height="26" fill="#706D67"/><rect x="144" y="418" width="112" height="26" fill="#801C25"/><rect x="256" y="418" width="112" height="26" fill="#3A5D13"/><rect x="368" y="418" width="112" height="26" fill="#745100"/><rect x="480" y="418" width="112" height="26" fill="#146866"/><rect x="592" y="418" width="112" height="26" fill="#843B10"/><rect x="704" y="418" width="112" height="26" fill="#206752"/><rect x="816" y="418" width="112" height="26" fill="#25221F"/>
+</svg>

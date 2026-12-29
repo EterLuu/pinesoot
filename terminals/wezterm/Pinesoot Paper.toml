@@ -1,0 +1,15 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+[metadata]
+name = "Pinesoot Paper"
+
+[colors]
+foreground = "#393632"
+background = "#F5F2ED"
+cursor_bg = "#994515"
+cursor_border = "#994515"
+cursor_fg = "#F5F2ED"
+selection_bg = "#CFCAC3"
+selection_fg = "#393632"
+split = "#D5D1CB"
+ansi = ["#F1EEE9", "#96232E", "#446D18", "#865E00", "#196A98", "#994515", "#267760", "#393632"]
+brights = ["#706D67", "#801C25", "#3A5D13", "#745100", "#146866", "#843B10", "#206752", "#25221F"]

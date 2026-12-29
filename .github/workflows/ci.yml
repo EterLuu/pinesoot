@@ -1,0 +1,45 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update && sudo apt-get install -y zsh fish shellcheck
+      - run: npm run check
+      - run: npm test
+      - run: shellcheck install.sh get.sh tests/*.sh shells/bash/pinesoot.bash
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install fish
+      - run: npm test
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: PowerShell 7
+        shell: pwsh
+        run: |
+          ./tests/install.ps1
+          ./tests/get.ps1
+          . ./shells/powershell/Pinesoot.ps1
+      - name: Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          ./tests/install.ps1
+          ./tests/get.ps1
+          . ./shells/powershell/Pinesoot.ps1

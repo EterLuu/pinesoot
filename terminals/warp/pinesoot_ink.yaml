@@ -1,0 +1,26 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+name: "Pinesoot Ink"
+accent: "#e0bb6e"
+cursor: "#f3a27b"
+background: "#212121"
+foreground: "#cacaca"
+details: darker
+terminal_colors:
+  bright:
+    black: "#9d9d9d"
+    blue: "#4eb2a6"
+    cyan: "#90d2ba"
+    green: "#add191"
+    magenta: "#fdb390"
+    red: "#f39392"
+    white: "#dddddd"
+    yellow: "#ecca86"
+  normal:
+    black: "#2f2f2f"
+    blue: "#69a7d4"
+    cyan: "#79cab5"
+    green: "#9cc47d"
+    magenta: "#f3a27b"
+    red: "#ea8180"
+    white: "#cacaca"
+    yellow: "#e0bb6e"

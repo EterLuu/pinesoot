@@ -1,0 +1,13 @@
+[/]
+visible-name='Pinesoot Ink'
+use-theme-colors=false
+background-color='#212121'
+foreground-color='#cacaca'
+bold-color-same-as-fg=true
+cursor-colors-set=true
+cursor-background-color='#f3a27b'
+cursor-foreground-color='#212121'
+highlight-colors-set=true
+highlight-background-color='#424242'
+highlight-foreground-color='#cacaca'
+palette=['#2f2f2f', '#ea8180', '#9cc47d', '#e0bb6e', '#69a7d4', '#f3a27b', '#79cab5', '#cacaca', '#9d9d9d', '#f39392', '#add191', '#ecca86', '#4eb2a6', '#fdb390', '#90d2ba', '#dddddd']

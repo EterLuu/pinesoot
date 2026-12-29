@@ -1,0 +1,17 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+[delta]
+    syntax-theme = ansi
+    light = true
+    # 不加这行，终端没声明真彩时（SSH、WSL 里常见）增删两种底色会变成同一种灰
+    true-color = always
+    minus-style = syntax "#F4DBD9"
+    minus-emph-style = syntax "#EEC2BE"
+    plus-style = syntax "#DAE9D7"
+    plus-emph-style = syntax "#BED7B8"
+    line-numbers-minus-style = red
+    line-numbers-plus-style = green
+    line-numbers-zero-style = brightblack
+    file-style = bold yellow
+    file-decoration-style = brightblack ul
+    hunk-header-decoration-style = none
+    whitespace-error-style = reverse red

@@ -1,0 +1,31 @@
+{
+  "name": "Pinesoot Paper",
+  "comment": "Pinesoot 松烟 · generated from palette.json, do not edit by hand",
+  "use-theme-colors": false,
+  "foreground-color": "#393632",
+  "background-color": "#F5F2ED",
+  "use-cursor-color": true,
+  "cursor-foreground-color": "#F5F2ED",
+  "cursor-background-color": "#994515",
+  "use-highlight-color": true,
+  "highlight-foreground-color": "#393632",
+  "highlight-background-color": "#CFCAC3",
+  "palette": [
+    "#F1EEE9",
+    "#96232E",
+    "#446D18",
+    "#865E00",
+    "#196A98",
+    "#994515",
+    "#267760",
+    "#393632",
+    "#706D67",
+    "#801C25",
+    "#3A5D13",
+    "#745100",
+    "#146866",
+    "#843B10",
+    "#206752",
+    "#25221F"
+  ]
+}

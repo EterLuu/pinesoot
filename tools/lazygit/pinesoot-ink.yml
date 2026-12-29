@@ -1,0 +1,12 @@
+# Pinesoot 松烟 · generated from palette.json, do not edit by hand
+gui:
+  theme:
+    activeBorderColor: [yellow, bold]
+    inactiveBorderColor: [default]
+    searchingActiveBorderColor: [cyan, bold]
+    optionsTextColor: [blue]
+    selectedLineBgColor: ['#424242']
+    cherryPickedCommitFgColor: [black]
+    cherryPickedCommitBgColor: [cyan]
+    unstagedChangesColor: [red]
+    defaultFgColor: [default]

@@ -1,0 +1,84 @@
+{
+  "name": "Pinesoot",
+  "zh": "松烟",
+  "flavors": {
+    "ink": {
+      "name": "Pinesoot Ink",
+      "zh": "松烟·墨",
+      "appearance": "dark",
+      "ui": {
+        "background": "#212121",
+        "foreground": "#CACACA",
+        "cursor": "#F3A27B",
+        "selection": "#424242",
+        "surface": "#2C2C2C",
+        "border": "#383838",
+        "muted": "#9D9D9D",
+        "faint": "#8A8A8A"
+      },
+      "ansi": {
+        "black": "#2F2F2F",
+        "red": "#EA8180",
+        "green": "#9CC47D",
+        "yellow": "#E0BB6E",
+        "blue": "#69A7D4",
+        "magenta": "#F3A27B",
+        "cyan": "#79CAB5",
+        "white": "#CACACA",
+        "brightBlack": "#9D9D9D",
+        "brightRed": "#F39392",
+        "brightGreen": "#ADD191",
+        "brightYellow": "#ECCA86",
+        "brightBlue": "#4EB2A6",
+        "brightMagenta": "#FDB390",
+        "brightCyan": "#90D2BA",
+        "brightWhite": "#DDDDDD"
+      },
+      "diff": {
+        "added": "#2A3528",
+        "addedWord": "#394E35",
+        "removed": "#3F2C2A",
+        "removedWord": "#603D3A"
+      }
+    },
+    "paper": {
+      "name": "Pinesoot Paper",
+      "zh": "松烟·纸",
+      "appearance": "light",
+      "ui": {
+        "background": "#F5F2ED",
+        "foreground": "#393632",
+        "cursor": "#994515",
+        "selection": "#CFCAC3",
+        "surface": "#E8E5DF",
+        "border": "#D5D1CB",
+        "muted": "#706D67",
+        "faint": "#706D67"
+      },
+      "ansi": {
+        "black": "#F1EEE9",
+        "red": "#96232E",
+        "green": "#446D18",
+        "yellow": "#865E00",
+        "blue": "#196A98",
+        "magenta": "#994515",
+        "cyan": "#267760",
+        "white": "#393632",
+        "brightBlack": "#706D67",
+        "brightRed": "#801C25",
+        "brightGreen": "#3A5D13",
+        "brightYellow": "#745100",
+        "brightBlue": "#146866",
+        "brightMagenta": "#843B10",
+        "brightCyan": "#206752",
+        "brightWhite": "#25221F"
+      },
+      "diff": {
+        "added": "#DAE9D7",
+        "addedWord": "#BED7B8",
+        "removed": "#F4DBD9",
+        "removedWord": "#EEC2BE"
+      }
+    }
+  }
+}

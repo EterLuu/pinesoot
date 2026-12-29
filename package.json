@@ -1,0 +1,15 @@
+{
+  "name": "pinesoot",
+  "version": "0.2.0",
+  "private": true,
+  "description": "松烟 Pinesoot：为长时间使用终端而做的低刺激配色",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "tweak": "node scripts/tweak.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node scripts/build.mjs --check && node --test tests/palette.test.mjs && bash tests/shells.sh && bash tests/install.sh && bash tests/get.sh"
+  }
+}

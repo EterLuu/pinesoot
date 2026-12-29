@@ -1,0 +1,29 @@
+// Pinesoot 松烟 · generated from palette.json, do not edit by hand
+themes {
+    pinesoot-ink {
+        fg "#CACACA"
+        bg "#424242"
+        black "#212121"
+        red "#EA8180"
+        green "#9CC47D"
+        yellow "#E0BB6E"
+        blue "#69A7D4"
+        magenta "#F3A27B"
+        cyan "#79CAB5"
+        white "#CACACA"
+        orange "#F3A27B"
+    }
+    pinesoot-paper {
+        fg "#393632"
+        bg "#CFCAC3"
+        black "#E8E5DF"
+        red "#96232E"
+        green "#446D18"
+        yellow "#865E00"
+        blue "#196A98"
+        magenta "#994515"
+        cyan "#267760"
+        white "#393632"
+        orange "#994515"
+    }
+}

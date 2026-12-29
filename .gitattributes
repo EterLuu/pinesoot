@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.reg text eol=crlf
+terminals/** linguist-generated
+terminals/README.md -linguist-generated
+shells/** linguist-generated
+tools/** linguist-generated
+agents/** linguist-generated
+assets/*.svg linguist-generated
+docs/palette.md linguist-generated
